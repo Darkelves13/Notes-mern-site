@@ -1,0 +1,67 @@
+.header-container {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+  /* background-color: rgb(254, 214, 165); */
+  height: 70px;
+  width: 1440px;
+  padding: 25px;
+  position: fixed;
+  top: 0;
+  z-index: 100;
+  /* In light mode: Peach. In dark mode: Dark Grey */
+  background-color: light-dark(rgb(254, 214, 165), var(--mantine-color-dark-7));
+
+  /* Optional: Add a subtle border in dark mode so it separates from the background */
+  border-bottom: 1px solid light-dark(transparent, var(--mantine-color-dark-4));
+}
+
+.note-container {
+  margin-left: 5px;
+  margin-top: 100px;
+}
+
+.button-container {
+  display: flex;
+  height: 50px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.notes-grid {
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  padding-left: 35px;
+}
+
+.notes-card {
+  display: flex;
+  flex-direction: column;
+  width: 320px;
+  height: 250px;
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0px 0px 10px 2px rgb(159, 153, 146);
+  margin-top: 45px;
+  /* background-color: rgb(252, 232, 207); */
+  /* In light mode: White. In dark mode: Slightly lighter grey than the background */
+  background-color: light-dark(#ffffff, var(--mantine-color-dark-6));
+  color: light-dark(#000000, var(--mantine-color-dark-0));
+}
+
+.notes-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 5px;
+  background-color: rgb(254, 214, 165);
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.notes-header h3 {
+  color: #00000f;
+}
